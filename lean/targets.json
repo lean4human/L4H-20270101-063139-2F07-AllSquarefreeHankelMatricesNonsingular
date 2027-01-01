@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-063139-2F07-AllSquarefreeHankelMatricesNonsingular",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5ad1fc91459581b22170b7f231bcffaa5a189031de6d59649fb9f5f92f380374",
+      "source": {
+        "revision": "a654c2fe41f49f39b0b44aa1058b33ee1a124fe4",
+        "path": "README.md",
+        "sha256": "285950a4af7994ec3865c67d9c7143bca74bec5606a9fc85683415bdddff4e6d",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A228549, revision 18, April 2, 2023. lines 5–6, first conjectural sentence.",
+        "prior_credit": "Zhi-Wei Sun proposed the conjecture. Sudharsan Rajendiran supplied the pinned Lean determinant definition in Open Math Agents."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, form the $n\\times n$ matrix $M_n$ with rows and columns numbered from $1$ to $n$. Its entry in row $i$ and column $j$ is $1$ if $i+j$ is squarefree and $0$ otherwise. A positive integer is squarefree if no square of an integer greater than $1$ divides it. Write $a(n)=\\det M_n$.\n\nIs $a(n)\\ne0$ for every integer $n\\ge1$?",
+          "title": "Are all squarefree Hankel matrices nonsingular?",
+          "value": "Determines nonsingularity at every positive order."
+        },
+        "zh": {
+          "statement": "给定正整数 $n$，构造行列均从 $1$ 到 $n$ 编号的 $n\\times n$ 矩阵 $M_n$。若 $i+j$ 不被任何大于 $1$ 的整数的平方整除，则第 $i$ 行第 $j$ 列的元素为 $1$，否则为 $0$。记 $a(n)=\\det M_n$。\n\n对每一个整数 $n\\ge1$，是否都有 $a(n)\\ne0$？",
+          "title": "平方自由数 Hankel 矩阵是否全都非奇异？",
+          "value": "判定每一个正阶是否非奇异。"
+        }
+      }
+    }
+  }
 }
