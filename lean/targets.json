@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5ad1fc91459581b22170b7f231bcffaa5a189031de6d59649fb9f5f92f380374",
-      "source": {
-        "revision": "a654c2fe41f49f39b0b44aa1058b33ee1a124fe4",
-        "path": "README.md",
-        "sha256": "285950a4af7994ec3865c67d9c7143bca74bec5606a9fc85683415bdddff4e6d",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A228549, revision 18, April 2, 2023. lines 5–6, first conjectural sentence.",
-        "prior_credit": "Zhi-Wei Sun proposed the conjecture. Sudharsan Rajendiran supplied the pinned Lean determinant definition in Open Math Agents."
-      },
       "reading": {
         "en": {
           "statement": "For a positive integer $n$, form the $n\\times n$ matrix $M_n$ with rows and columns numbered from $1$ to $n$. Its entry in row $i$ and column $j$ is $1$ if $i+j$ is squarefree and $0$ otherwise. A positive integer is squarefree if no square of an integer greater than $1$ divides it. Write $a(n)=\\det M_n$.\n\nIs $a(n)\\ne0$ for every integer $n\\ge1$?",
@@ -35,7 +23,43 @@
           "title": "平方自由数 Hankel 矩阵是否全都非奇异？",
           "value": "判定每一个正阶是否非奇异。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At order one the matrix has the single entry one.",
+        "correspondence": {
+          "conclusion": "Determines nonsingularity at every positive order.",
+          "correspondence": "Both shifted indices are represented by adding two to their zero-based sum.",
+          "definitions": "Use one-based indices and the integer determinant of the squarefree indicator matrix.",
+          "hypotheses": "The original matrix order is positive.",
+          "reviewer": "site-review-9GTw4LocGXJjtkIGVIzZtIWuvOEecrDllbWEW4XnTig",
+          "scope": "All positive integer orders.",
+          "source_statement": "Determines nonsingularity at every positive order."
+        },
+        "dependencies": "The determinant is defined directly using the squarefree predicate.",
+        "domains": "Natural orders, finite indices, integer determinant, and the real line for the limit.",
+        "evidence": {
+          "audit_sha256": "4a4c9b469fc172dd3ce5cfd3cdf802ad3c1ec9b5204c285c5686efc3eb445272",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b757cd8368af98f270091d03cab6f7d24039da84ed7855a7e3826bbfbc866013"
+        },
+        "nonvacuity": "Every positive integer order defines a finite square matrix.",
+        "preparer": "site-publication-a654c2fe41f49f39b0b44aa1058b33ee1a124fe4",
+        "reviewer": "site-review-9GTw4LocGXJjtkIGVIzZtIWuvOEecrDllbWEW4XnTig",
+        "source_sha256": "285950a4af7994ec3865c67d9c7143bca74bec5606a9fc85683415bdddff4e6d",
+        "target_digest": "5ad1fc91459581b22170b7f231bcffaa5a189031de6d59649fb9f5f92f380374"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A228549, revision 18, April 2, 2023. lines 5–6, first conjectural sentence.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun proposed the conjecture. Sudharsan Rajendiran supplied the pinned Lean determinant definition in Open Math Agents.",
+        "revision": "a654c2fe41f49f39b0b44aa1058b33ee1a124fe4",
+        "sha256": "285950a4af7994ec3865c67d9c7143bca74bec5606a9fc85683415bdddff4e6d"
+      },
+      "state": "ready",
+      "target_digest": "5ad1fc91459581b22170b7f231bcffaa5a189031de6d59649fb9f5f92f380374"
     }
   }
 }

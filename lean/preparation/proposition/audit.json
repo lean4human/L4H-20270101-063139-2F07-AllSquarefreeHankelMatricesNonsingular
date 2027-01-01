@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At order one the tested sum is two, giving the sole entry one. At order two the maximal sum is four, giving a zero at the last entry.",
+      "clause": "rule",
+      "conclusion": "The target forms the integer determinant of the same squarefree indicator matrix specified on line 5.",
+      "definitions": "The corresponding one-based indices are i.val plus one and j.val plus one. Their sum is i.val plus j.val plus two.",
+      "dependencies": "Mathlib supplies the natural-number Squarefree predicate and the integer Matrix.det. The definition uses no conjectural premise.",
+      "hypotheses": "The source uses positive orders. The auxiliary definition extends to order zero and agrees on every positive order.",
+      "nonvacuity": "Order two already exercises both branches of the indicator and gives the nontrivial determinant minus one.",
+      "quantifiers": "For each natural order, both indices run through every element of Fin n exactly once in the matrix definition.",
+      "scope_and_credit": "This clause transcribes Zhi-Wei Sun's determinant rule. Credit for the matching external Lean definition belongs to Sudharsan Rajendiran.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one is included and gives one. Order zero is outside the source domain and is excluded by the Lean guard.",
+      "clause": "nonzero",
+      "conclusion": "The conclusion is that this integer determinant is unequal to zero at every positive order, as asked in line 6.",
+      "definitions": "The named integer function is the determinant of the squarefree indicator matrix defined in the accompanying rule.",
+      "dependencies": "The target needs the shared determinant definition, the natural ordering and integer inequality with zero.",
+      "hypotheses": "Positivity of the order is the only guard, since the source imposes no parity, divisibility or range condition.",
+      "nonvacuity": "Every positive order meets the guard and defines a finite integer matrix. The checked finite range does not exhaust that domain.",
+      "quantifiers": "A universal natural-order quantifier guarded by one less than or equal to n is exactly the set of positive integer orders.",
+      "scope_and_credit": "This clause corresponds to Sun's first conjecture in the OEIS entry. The partial numerical verification through order 500 is separate.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b757cd8368af98f270091d03cab6f7d24039da84ed7855a7e3826bbfbc866013",
+  "repository": "lean4human/L4H-20270101-063139-2F07-AllSquarefreeHankelMatricesNonsingular",
+  "reviewer_operation": "site-review-9GTw4LocGXJjtkIGVIzZtIWuvOEecrDllbWEW4XnTig",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target states the first conjecture, nonvanishing of the integer determinant at every positive order. The two clauses jointly cover the squarefree entry rule, the signed integer determinant and the exact conjectural conclusion. Both frozen digests matched and the submitted Lean text elaborated with Lean 4.35.0 at trust zero.",
+  "source_digest": "285950a4af7994ec3865c67d9c7143bca74bec5606a9fc85683415bdddff4e6d",
+  "target_id": "proposition"
+}
